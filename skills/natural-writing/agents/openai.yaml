@@ -1,0 +1,6 @@
+interface:
+  display_name: "Natural Writing"
+  short_description: "Clear, natural writing in English and Spanish"
+  default_prompt: "Use $natural-writing to draft, revise, or audit this English or Spanish text."
+policy:
+  allow_implicit_invocation: true
